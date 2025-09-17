@@ -1,0 +1,1 @@
+Homework tracker school project made with React

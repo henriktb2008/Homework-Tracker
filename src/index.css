@@ -1,0 +1,109 @@
+:root {
+    font-family: system-ui, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    --amethyst: hsla(267, 72%, 63%, 1);
+    --brilliant-rose: hsla(324, 84%, 65%, 1);
+    --maize: hsla(52, 99%, 62%, 1);
+    --deep-sky-blue: hsla(195, 100%, 49%, 1);
+    --aquamarine: hsla(172, 100%, 48%, 1);
+    
+    --white: hsla(30, 8%, 95%, 1);
+    --gray: hsla(240, 3%, 83%, 1);
+    --black: hsla(205, 11%, 22%), 1;
+
+    color-scheme: light dark;
+    color: var(--black);
+    background-color: var(--white);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    color: var(--deep-sky-blue);
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: var(--amethyst);
+}
+
+header {
+    border-bottom: 1px solid var(--gray);
+    padding-block: 0.75rem;
+    overflow: hidden;
+    position: fixed;
+    width: 100vw;
+}
+
+header > nav > ul {
+    list-style-type: none;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+main {
+    padding-top: 4rem;
+    padding-inline: 6rem;
+}
+
+.create_homework_form {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 99;
+    border-radius: 0.5rem;
+    padding: 1rem 1rem;
+}
+
+.create_homework_form > form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.homework-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.homework-list > article {
+    border: 1px solid var(--gray);
+    border-radius: 0.2rem;
+    padding: 0.5rem 1rem;
+
+}
+
+button {
+    background-color: var(--deep-sky-blue);
+    transition: background-color 0.3s;
+    border: none;
+    padding: 0.2rem 1rem;
+    border-radius: 0.2rem;
+}
+
+button:hover {
+    background-color: var(--amethyst);
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+        color: var(--white);
+        background-color: var(--black);
+    }
+}
