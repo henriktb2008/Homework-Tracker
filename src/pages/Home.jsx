@@ -7,9 +7,10 @@ export default function Home() {
         <>
             <Header />
             <main>
-                <h1>Homework Tracker</h1>
-                <HomeworkList />
-                <CreateHomeworkForm />
+                <div className="app-container">
+                    <HomeworkList />
+                    <CreateHomeworkForm />
+                </div>
             </main>
         </>
     )

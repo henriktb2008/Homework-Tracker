@@ -22,13 +22,11 @@ export default function CreateHomeworkForm() {
     }
 
     return (
-        <div className="create_homework_form">
-            <form action={addHomework}>
-                <input type="text" name="title" placeholder="Title" />
-                <input type="text" name="desc" placeholder="Description" />
-                <input type="date" name="dueDate" />
-                <button type="submit">Create</button>
-            </form>
-        </div>
+        <form className="create_homework_form" action={addHomework}>
+            <input type="text" name="title" placeholder="Title" required />
+            <textarea name="desc" placeholder="Description" required />
+            <input type="date" name="dueDate" />
+            <button type="submit">Create</button>
+        </form>
     )
 }

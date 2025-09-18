@@ -30,6 +30,11 @@
     box-sizing: border-box;
 }
 
+body {
+    height: 100dvh;
+    overflow: hidden;
+}
+
 a {
     color: var(--deep-sky-blue);
     transition: color 0.3s;
@@ -37,6 +42,10 @@ a {
 
 a:hover {
     color: var(--amethyst);
+}
+
+textarea {
+    resize: none;
 }
 
 header {
@@ -58,35 +67,40 @@ header > nav > ul {
 main {
     padding-top: 8rem;
     padding-inline: 6rem;
+    height: 100%;
+}
+
+.app-container {
+    display: flex;
+    gap: 1rem;
 }
 
 .create_homework_form {
-    position: fixed;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    z-index: 99;
+    flex: 1 0 auto;
     border-radius: 0.5rem;
-    padding: 1rem 1rem;
-}
-
-.create_homework_form > form {
     display: flex;
     flex-direction: column;
     gap: 0.2rem;
+    height: 100%;
+}
+
+.create_homework_form > * {
+    flex: 1 0 auto;
 }
 
 .homework-list {
+    flex: 3 0 auto;
     display: flex;
     flex-direction: column;
     gap: 0.5rem;
+    overflow-y: scroll;
+    scrollbar-width: none;
 }
 
 .homework-list > article {
     border: 1px solid var(--gray);
     border-radius: 0.2rem;
     padding: 0.5rem 1rem;
-
 }
 
 button {
